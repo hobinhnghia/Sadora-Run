@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /wp-login.php
+Disallow: /index.php
+Disallow: /wp-admin
+Disallow: /admin
+Disallow: /phpmyadmin
+Disallow: /api
+Disallow: /apple-touch-icon.png
+Disallow: /favicon.ico
+Disallow: /.env
+Disallow: /.git
